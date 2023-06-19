@@ -62,7 +62,7 @@ distclean: clean
 
 disasm:
 	$(RM) -r assets asm
-	$(SPLAT) sa1.yaml --modes code data bin
+	$(SPLAT) sa2.yaml --modes code data bin
 	$(RM) asm/header.s
 
 setup:

@@ -1,0 +1,61 @@
+
+
+data 0x010 aisetnextbuf		D1AB0	D_804E7C80
+data 0x010 sl			D1AC0	D_804E7C90
+data 0x010 controller		D1AD0	D_804E7CA0
+data 0x010 seteventmesg		D1AE0	D_804E7CB0
+data 0x010 sched		D1AF0	D_804E7CC0
+data 0x010 siacs		D1B00	D_804E7CD0
+data 0x020 thread		D1B10	D_804E7CE0
+data 0x010 timerintr		
+data 0x020 vimgr
+data 0x030 exceptasm		D2D80	D_804E8F50
+data 0x030 pimgr		
+data 0x010 piacs
+data 0x010 sign			D2DF0	D_804E8FC0
+data 0x010 fsinit
+data 0x010 cert			D2E10	D_804E8FE0
+data 0x010 rl			D2E20	D_804E8FF0
+data 0x010 contpfs		D2E30	D_804E9000
+data 0x040 initialize		
+data 0x190 drvrNew		D2E80	D_804E9050
+data 0x100 env			D3010	D_804E91E0
+data 0x050 xprintf		D3110	D_804E92E0
+data 0x070 vi			
+data 0x010 cartrominit
+data 0x010 cardinit
+data 0x030 xlitob		D3290	D_804E9460
+data 0x010 gzip			D32D0	D_804E9490 (?)
+
+
+
+rodata 0x040 sndplayer		D3700	jtbl_804E98D0
+rodata 0x010 synthesizer	D3740	D_804E9910
+rodata 0x020 sched		D3750	jtbl_804E9920
+rodata 0x050 exceptasm		D3770	D_804E9940
+rodata 0x080 setintmask		D37C0	D_804E9990
+rodata 0x020 devmgr		D3840	jtbl_804E9A10
+rodata 0x020 state		D3860	D_804E9A30
+rodata 0x010 sign		D3880	D_804E9A50
+rodata 0x010 fsinit		
+rodata 0x020 launch		D38A0	D_804E9A70
+rodata 0x010 cert		D38C0	D_804E9A90
+rodata 0x010 rl			D38D0	D_804E9AA0
+rodata 0x010 meta		D38E0	D_804E9AB0
+rodata 0x020 drvrNew		D3930	jtbl_804E9B00
+rodata 0x0A0 env		D3950	jtbl_804E9B20
+rodata 0x030 resample		D39F0	D_804E9BC0
+rodata 0x030 reverb		D3A20	jtbl_804E9BF0
+rodata 0x180 xprintf		D3A50	D_804E9C20
+rodata 0x030 cardinit		D3BD0	804E9DA0
+rodata 0x010 auxdata		D3C00	D_804E9DD0
+rodata 0x060 xldtob		D3C10	D_804E9DE0
+rodata 0x100 _divdi3		D3C70	D_804E9E40
+rodata 0x100 _udivdi3		
+rodata 0x100 _umoddi3		D3E70	D_804EA040
+rodata 0x220 poly_math		D3F70	D_804EA140
+rodata 0x010 gzip		
+rodata 0xA80 inflate		
+rodata 0x100 inftrees		
+rodata 0x0C0 zutil		
+rodata 0x060 inffast		

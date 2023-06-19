@@ -14,15 +14,15 @@ options:
   # src_path: src
   # build_path: build
   # undefined_funcs_auto: True
-  undefined_funcs_auto_path: tools/splat_files/undefined_funcs_auto.txt
+  undefined_funcs_auto_path: tools/splat_files/sa1/undefined_funcs_auto.txt
   # undefined_syms_auto: True
-  undefined_syms_auto_path: tools/splat_files/undefined_syms_auto.txt
+  undefined_syms_auto_path: tools/splat_files/sa1/undefined_syms_auto.txt
   symbol_addrs_path:
-   - tools/splat_files/symbol_addrs_text.txt
-   - tools/splat_files/symbol_addrs_data.txt
-   - tools/splat_files/symbol_addrs_bss.txt
-   - tools/splat_files/ignored_addresses.txt
-  reloc_addrs_path: tools/splat_files/relocs.txt
+   - tools/splat_files/sa1/symbol_addrs_text.txt
+   - tools/splat_files/sa1/symbol_addrs_data.txt
+   - tools/splat_files/sa1/symbol_addrs_bss.txt
+   - tools/splat_files/sa1/ignored_addresses.txt
+  reloc_addrs_path: tools/splat_files/sa1/relocs.txt
   # extensions_path: tools/splat_ext
   # mips_abi_float_regs: o32
   # section_order: [".text", ".data", ".rodata", ".bss"]
